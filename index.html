@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matt's KOReader Repo — ZenPM</title>
+<style>
+  :root {
+    --bg: #fbfbfa; --fg: #1a1a18; --muted: #6b6b63;
+    --line: #e2e2dc; --card: #fff; --accent: #3a6b4f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #16161a; --fg: #e8e8e4; --muted: #9a9a92;
+      --line: #2c2c33; --card: #1d1d22; --accent: #7fb894;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 3rem 1.25rem 4rem;
+    background: var(--bg); color: var(--fg);
+    font: 16px/1.65 ui-sans-serif, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 42rem; margin: 0 auto; }
+  h1 { font-size: 1.75rem; margin: 0 0 .35rem; letter-spacing: -.02em; }
+  .sub { color: var(--muted); margin: 0 0 2.5rem; }
+  h2 { font-size: .8rem; text-transform: uppercase; letter-spacing: .09em;
+       color: var(--muted); margin: 2.5rem 0 .85rem; font-weight: 600; }
+  code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  pre {
+    background: var(--card); border: 1px solid var(--line); border-radius: 8px;
+    padding: .85rem 1rem; overflow-x: auto; font-size: .875rem; margin: 0;
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+    padding: 1.1rem 1.25rem; margin-bottom: .75rem;
+  }
+  .card h3 { margin: 0 0 .3rem; font-size: 1.05rem; }
+  .card p { margin: 0 0 .6rem; color: var(--muted); font-size: .925rem; }
+  a { color: var(--accent); }
+  .meta { font-size: .8rem; color: var(--muted); }
+  .note {
+    border-left: 3px solid var(--line); padding: .1rem 0 .1rem 1rem;
+    color: var(--muted); font-size: .9rem; margin: 1rem 0 0;
+  }
+  footer { margin-top: 3.5rem; padding-top: 1.25rem;
+           border-top: 1px solid var(--line);
+           color: var(--muted); font-size: .85rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Matt's KOReader Repo</h1>
+  <p class="sub">A <a href="https://github.com/xZenLabs/zen-pm">ZenPM</a>
+     package repository for my KOReader plugins.</p>
+
+  <h2>Add this repo</h2>
+  <pre>https://matthewbriggs.github.io/zenpm-repo/</pre>
+  <p class="note">ZenPM will label this repo <code>warn-unsigned</code> — only
+     the official ZenLabs repo carries their signature. Add it only if you
+     trust me; every package points at a public GitHub release you can read
+     first.</p>
+
+  <h2>Packages</h2>
+  <div class="card">
+    <h3>Fetcher</h3>
+    <p>One-tap sync: KOReader OTA updates, OPDS book downloads, plugin, patch
+       and font updates, and self-update.</p>
+    <span class="meta">
+      <a href="https://github.com/MatthewBriggs/fetcher.koplugin">Source</a>
+      &nbsp;·&nbsp; utility &nbsp;·&nbsp; koreader
+    </span>
+  </div>
+
+  <footer>
+    <a href="manifest.json">manifest.json</a> &nbsp;·&nbsp;
+    <a href="https://github.com/MatthewBriggs/zenpm-repo">Repository</a>
+  </footer>
+</main>
+</body>
+</html>

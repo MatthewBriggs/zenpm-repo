@@ -1,0 +1,27 @@
+{
+  "schema_version": "1",
+  "repo": {
+    "id": "MattRepo",
+    "name": "Matt's KOReader Repo",
+    "url": "https://matthewbriggs.github.io/zenpm-repo/"
+  },
+  "packages": [
+    {
+      "id": "fetcher",
+      "name": "Fetcher",
+      "description": "One-tap sync: KOReader OTA updates, OPDS book downloads, plugin, patch and font updates, and self-update.",
+      "author": "MatthewBriggs",
+      "category": "utility",
+      "platforms": [
+        "koreader"
+      ],
+      "dependencies": [],
+      "source": "https://github.com/MatthewBriggs/fetcher.koplugin",
+      "source_type": "release",
+      "source_asset": "fetcher.koplugin.zip",
+      "version": "0.12.2",
+      "published_at": "2026-07-25T15:21:19Z",
+      "size": "33409"
+    }
+  ]
+}

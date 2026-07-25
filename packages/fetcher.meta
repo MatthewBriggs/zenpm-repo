@@ -1,0 +1,12 @@
+# Fetcher plugin for KOReader
+# https://github.com/MatthewBriggs/fetcher.koplugin
+id=fetcher
+name=Fetcher
+description=One-tap sync: KOReader OTA updates, OPDS book downloads, plugin, patch and font updates, and self-update.
+author=MatthewBriggs
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/MatthewBriggs/fetcher.koplugin
+source_type=release
+source_asset=fetcher.koplugin.zip
